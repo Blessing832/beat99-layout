@@ -1,0 +1,47 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Main 3–column area */
+.layout {
+    display: flex;        /* put the three columns in a row */
+    min-height: 80vh;     /* make them tall */
+}
+
+/* Left column */
+.layout__left {
+    width: 20%;
+    background: #f7e4b2;  /* light yellow-ish */
+    padding: 1rem;
+    border-radius: 20px 0 0 0;
+}
+
+/* Middle column */
+.layout__main {
+    flex: 1;              /* take remaining space */
+    background: #b9f0f4;  /* light teal */
+    padding: 1rem;
+}
+
+/* Right column */
+.layout__right {
+    width: 20%;
+    background: #f7b5e5;  /* light pink/purple */
+    padding: 1rem;
+    border-radius: 0 20px 0 0;
+}
+
+/* Footer */
+.layout__footer {
+    background: #5bc7e3;   /* blue like your sketch */
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
